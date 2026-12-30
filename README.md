@@ -1,4 +1,4 @@
-# Sakarya Üniversitesi · Sistem Yöneticiliği
+# Sistem Yöneticiliği Notları
 
 Sınava hazırlık için hazırlanan konu özetleri ve çalışma notları. Bu depo kişisel bir çalışma arşividir.
 
